@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#101110">
-<meta name="description" content="Print3D creates custom 3D printed pieces, prototypes and personalised designs. Bring your idea to life.">
+<meta name="description" content="Discover a curated collection of thoughtfully selected 3D-printed products by Print3D.">
 <title>Print3D | Ideas, Made Real.</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -63,6 +63,7 @@ h1 em{font-style:normal;color:var(--lime)}
 h2{font-size:clamp(36px,5vw,54px);font-weight:600}
 .section-intro{max-width:390px;color:var(--muted);font-size:14px}
 .services{background:#151815;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.shop-empty{min-height:245px;border:1px dashed rgba(200,241,105,.28);border-radius:9px;background:linear-gradient(120deg,rgba(200,241,105,.045),rgba(255,255,255,.012));display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:35px 22px}.shop-empty-mark{width:45px;height:45px;border:1px solid rgba(200,241,105,.45);border-radius:12px;display:grid;place-items:center;color:var(--lime);font-family:"Space Grotesk";font-weight:700;margin-bottom:20px}.shop-empty-mark span{font-size:9px}.shop-empty h3{font-size:22px;letter-spacing:-.6px;margin-bottom:9px}.shop-empty p{font-size:13px;color:var(--muted)}
 .service-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
 .service{padding:30px 27px 32px;background:var(--panel);border:1px solid var(--line);border-radius:8px;min-height:230px;transition:border-color .25s,transform .25s}
 .service:hover{border-color:rgba(200,241,105,.5);transform:translateY(-5px)}
@@ -96,17 +97,17 @@ footer{border-top:1px solid var(--line);padding:27px 0;color:#7f867a;font-size:1
   <a class="brand" href="#home" aria-label="Print3D home"><span class="brand-mark">P<span style="font-size:10px">3D</span></span><span>Print<span>3D</span></span></a>
   <button class="menu-btn" id="menuBtn" aria-label="Open navigation" aria-expanded="false">☰</button>
   <nav class="nav" id="nav">
-    <a href="#home">Home</a><a href="#services">What we do</a><a href="#process">How it works</a><a class="nav-cta" href="https://wa.me/919823847358?text=Hi%20Print3D%2C%20I%20have%20a%203D%20printing%20enquiry." target="_blank" rel="noopener">Let's talk ↗</a>
+    <a href="#home">Home</a><a href="#shop">Shop</a><a href="#services">Our approach</a><a href="#process">How to order</a><a class="nav-cta" href="https://wa.me/919823847358?text=Hi%20Print3D%2C%20I%20have%20a%203D%20printing%20enquiry." target="_blank" rel="noopener">Let's talk ↗</a>
   </nav>
 </header>
 <main>
 <section class="hero" id="home">
   <div class="wrap hero-inner">
     <div>
-      <div class="eyebrow">Custom 3D printing studio</div>
-      <h1>Ideas,<br>made <em>real.</em></h1>
-      <p class="hero-copy">From a first sketch to a finished print, Print3D helps turn digital ideas into objects you can hold. Thoughtful details. Made to be yours.</p>
-      <div class="actions"><a class="btn btn-primary" href="https://wa.me/919823847358?text=Hi%20Print3D%2C%20I%20want%20to%20discuss%20a%20custom%203D%20print." target="_blank" rel="noopener">Start a project <span>↗</span></a><a class="btn btn-ghost" href="#services">Explore what we do <span>↓</span></a></div>
+      <div class="eyebrow">A curated 3D-printed collection</div>
+      <h1>Small things.<br>Made <em>3D.</em></h1>
+      <p class="hero-copy">Discover a handpicked collection of 3D-printed toys, collectibles, desk pieces and more. Fresh finds, satisfying details, and objects made to bring a little character to your space.</p>
+      <div class="actions"><a class="btn btn-primary" href="#shop">Explore the collection <span>↓</span></a><a class="btn btn-ghost" href="#process">How to order <span>↗</span></a></div>
     </div>
     <div class="hero-art" aria-label="Abstract geometric 3D object illustration">
       <div class="orbit"></div>
@@ -116,31 +117,32 @@ footer{border-top:1px solid var(--line);padding:27px 0;color:#7f867a;font-size:1
   </div>
   <div class="scroll-note">Scroll to explore &nbsp; ↓</div>
 </section>
+<section class="section shop" id="shop"><div class="wrap"><div class="section-head reveal"><div><div class="kicker">The shop</div><h2>Our collection.<br>Your next favourite.</h2></div><p class="section-intro">A growing selection of 3D-printed pieces, picked by Print3D. The first collection is getting ready.</p></div><div class="shop-empty reveal"><span class="shop-empty-mark">P<span>3D</span></span><h3>Something good is taking shape.</h3><p>Our collection will be here soon. Check back for the first drop.</p></div></div></section>
 <section class="section services" id="services">
   <div class="wrap">
-    <div class="section-head reveal"><div><div class="kicker">What we do</div><h2>Built around<br>your ideas.</h2></div><p class="section-intro">Whether you have a clear design or just the beginning of an idea, let's find a way to bring it into the real world.</p></div>
+    <div class="section-head reveal"><div><div class="kicker">The Print3D point of view</div><h2>Picked with<br>purpose.</h2></div><p class="section-intro">We choose the pieces that make our collection. From playful desk companions to display-worthy finds, every product starts with a reason to print.</p></div>
     <div class="service-grid">
-      <article class="service reveal"><div class="service-no">01 / CUSTOM</div><h3>Custom creations</h3><p>Personalised 3D printed pieces shaped around your concept, style and purpose.</p></article>
-      <article class="service reveal"><div class="service-no">02 / PROTOTYPE</div><h3>Prototypes & parts</h3><p>Turn a digital model into a physical prototype and explore how your idea takes shape.</p></article>
-      <article class="service reveal"><div class="service-no">03 / DESIGNED</div><h3>Print-ready ideas</h3><p>Have a model in mind? Share the details and let's work out the next step together.</p></article>
+      <article class="service reveal"><div class="service-no">01 / CURATED</div><h3>A selected collection</h3><p>Products are chosen by Print3D. Browse the pieces we think are worth bringing home.</p></article>
+      <article class="service reveal"><div class="service-no">02 / 3D PRINTED</div><h3>Made layer by layer</h3><p>Each piece is brought to life through the detail and craft of 3D printing.</p></article>
+      <article class="service reveal"><div class="service-no">03 / ALWAYS EVOLVING</div><h3>A growing lineup</h3><p>New finds and fresh additions will keep the Print3D collection moving forward.</p></article>
     </div>
   </div>
 </section>
 <section class="section" id="process">
   <div class="wrap">
-    <div class="section-head reveal"><div><div class="kicker">The process</div><h2>Simple from<br>start to finish.</h2></div><p class="section-intro">No complicated process. Just a conversation, a plan, and a little layer-by-layer magic.</p></div>
+    <div class="section-head reveal"><div><div class="kicker">How to order</div><h2>Pick it.<br>Make it yours.</h2></div><p class="section-intro">Finding your next favourite is simple. Browse the collection, message us, and we'll help with the order.</p></div>
     <div class="process-grid">
-      <article class="step reveal"><div class="step-num">01 — SHARE</div><h3>Tell us your idea</h3><p>Send a design, reference image, dimensions or a description of what you have in mind.</p></article>
-      <article class="step reveal"><div class="step-num">02 — PLAN</div><h3>Work out the details</h3><p>We'll discuss the requirements and confirm the approach before moving ahead.</p></article>
-      <article class="step reveal"><div class="step-num">03 — CREATE</div><h3>Bring it to life</h3><p>Your idea becomes a real, tangible print, one carefully placed layer at a time.</p></article>
+      <article class="step reveal"><div class="step-num">01 — BROWSE</div><h3>Explore the collection</h3><p>Take a look through the products available in the Print3D shop.</p></article>
+      <article class="step reveal"><div class="step-num">02 — CHOOSE</div><h3>Pick your piece</h3><p>Choose the product you like and check the available options and details.</p></article>
+      <article class="step reveal"><div class="step-num">03 — ORDER</div><h3>Message Print3D</h3><p>Contact us on WhatsApp to place your order and confirm the next steps.</p></article>
     </div>
   </div>
 </section>
 <section class="cta-section">
-  <div class="wrap"><div class="cta-panel reveal"><div class="kicker">Your idea starts here</div><h2>Have something<br>in mind?</h2><p>Let's talk about what you want to create.</p><a class="btn btn-primary" href="https://wa.me/919823847358?text=Hi%20Print3D%2C%20I%20have%20an%20idea%20for%20a%203D%20print." target="_blank" rel="noopener">Message Print3D on WhatsApp ↗</a></div></div>
+  <div class="wrap"><div class="cta-panel reveal"><div class="kicker">Stay in the loop</div><h2>Found something<br>you like?</h2><p>Our collection is on its way. Message us to hear what's coming next.</p><a class="btn btn-primary" href="https://wa.me/919823847358?text=Hi%20Print3D%2C%20I%27d%20like%20to%20know%20about%20your%203D%20printed%20collection." target="_blank" rel="noopener">Message Print3D on WhatsApp ↗</a></div></div>
 </section>
 </main>
-<footer><div class="wrap footer-inner"><div class="footer-brand">Print<span>3D</span></div><div>Custom 3D printing &nbsp;·&nbsp; Ideas, made real.</div><div>© <span id="year"></span> Print3D</div></div></footer>
+<footer><div class="wrap footer-inner"><div class="footer-brand">Print<span>3D</span></div><div>A selected collection of 3D-printed products.</div><div>© <span id="year"></span> Print3D</div></div></footer>
 <script>
 const menuBtn=document.getElementById('menuBtn');
 const nav=document.getElementById('nav');
