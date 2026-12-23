@@ -42,7 +42,7 @@ h1 em{font-style:normal;color:var(--lime)}
 .btn-primary:hover{background:#d8ff82}
 .btn-ghost{border:1px solid var(--line);color:var(--ink)}
 .btn-ghost:hover{border-color:var(--lime);color:var(--lime)}
-.hero-art{min-height:440px;position:relative;display:grid;place-items:center}
+.hero-art{min-height:440px;position:relative;display:grid;place-items:center;isolation:isolate}.dragon-image{display:block;width:min(112%,560px);max-width:none;height:auto;object-fit:contain;filter:drop-shadow(0 30px 55px rgba(0,0,0,.62));mix-blend-mode:screen;transform:translateX(2%) scale(1.03);animation:dragonFloat 7s ease-in-out infinite}.hero-art:before{content:"";position:absolute;width:78%;height:35%;bottom:7%;left:13%;z-index:-1;background:radial-gradient(ellipse,rgba(158,207,57,.22),transparent 68%);filter:blur(24px)}@keyframes dragonFloat{0%,100%{transform:translateX(2%) translateY(0) scale(1.03)}50%{transform:translateX(2%) translateY(-9px) scale(1.03)}}
 .orbit{position:absolute;width:min(390px,90%);aspect-ratio:1;border:1px solid rgba(200,241,105,.19);border-radius:50%;transform:rotate(-24deg)}
 .orbit:before,.orbit:after{content:"";position:absolute;border:1px solid rgba(200,241,105,.13);border-radius:50%;inset:35px -22px;transform:rotate(58deg)}
 .orbit:after{inset:75px -40px;transform:rotate(-48deg)}
@@ -87,8 +87,8 @@ footer{border-top:1px solid var(--line);padding:27px 0;color:#7f867a;font-size:1
 .footer-brand span{color:var(--lime)}
 .reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
 .reveal.visible{opacity:1;transform:translateY(0)}
-@media(max-width:800px){.hero{min-height:auto;padding:145px 0 90px}.hero-inner{grid-template-columns:1fr;gap:15px}.hero-art{min-height:330px}.art-card{width:245px}.orbit{width:300px}.section{padding:82px 0}.section-head{display:block}.section-intro{margin-top:20px}.service-grid{grid-template-columns:1fr}.service{min-height:190px}.service h3{margin-top:25px}.process-grid{grid-template-columns:1fr;gap:30px}.cta-panel{padding:40px 27px}.nav{display:none;position:absolute;top:70px;left:24px;right:24px;padding:20px;background:#1a1e19;border:1px solid var(--line);border-radius:8px;flex-direction:column;align-items:stretch;gap:18px}.nav.open{display:flex}.menu-btn{display:block}.nav-cta{text-align:center}.scroll-note{display:none}}
-@media(max-width:480px){.wrap{width:calc(100% - 36px)}.topbar{height:70px}.brand{font-size:19px}.hero{padding-top:125px}h1{font-size:54px;letter-spacing:-2.8px}.hero-copy{font-size:14px}.hero-art{min-height:300px}.art-card{width:225px}.orbit{width:270px}.actions .btn{width:100%}.footer-inner{align-items:flex-start;flex-direction:column;gap:8px}}
+@media(max-width:800px){.hero{min-height:auto;padding:145px 0 90px}.hero-inner{grid-template-columns:1fr;gap:15px}.hero-art{min-height:330px}.dragon-image{width:min(112%,500px)}.art-card{width:245px}.orbit{width:300px}.section{padding:82px 0}.section-head{display:block}.section-intro{margin-top:20px}.service-grid{grid-template-columns:1fr}.service{min-height:190px}.service h3{margin-top:25px}.process-grid{grid-template-columns:1fr;gap:30px}.cta-panel{padding:40px 27px}.nav{display:none;position:absolute;top:70px;left:24px;right:24px;padding:20px;background:#1a1e19;border:1px solid var(--line);border-radius:8px;flex-direction:column;align-items:stretch;gap:18px}.nav.open{display:flex}.menu-btn{display:block}.nav-cta{text-align:center}.scroll-note{display:none}}
+@media(max-width:480px){.wrap{width:calc(100% - 36px)}.topbar{height:70px}.brand{font-size:19px}.hero{padding-top:125px}h1{font-size:54px;letter-spacing:-2.8px}.hero-copy{font-size:14px}.hero-art{min-height:300px}.dragon-image{width:min(112%,430px)}.art-card{width:225px}.orbit{width:270px}.actions .btn{width:100%}.footer-inner{align-items:flex-start;flex-direction:column;gap:8px}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important;animation:none!important}.reveal{opacity:1;transform:none}}
 </style>
 </head>
@@ -109,10 +109,8 @@ footer{border-top:1px solid var(--line);padding:27px 0;color:#7f867a;font-size:1
       <p class="hero-copy">Discover a handpicked collection of 3D-printed toys, collectibles, desk pieces and more. Fresh finds, satisfying details, and objects made to bring a little character to your space.</p>
       <div class="actions"><a class="btn btn-primary" href="#shop">Explore the collection <span>↓</span></a><a class="btn btn-ghost" href="#process">How to order <span>↗</span></a></div>
     </div>
-    <div class="hero-art" aria-label="Abstract geometric 3D object illustration">
-      <div class="orbit"></div>
-      <div class="art-card"><div class="art-top"><span>Print3D / Studio</span><span>001</span></div><div class="art-symbol"><div class="cube"><i class="cube-face front"></i><i class="cube-face side"></i><i class="cube-face top"></i></div></div><div class="art-bottom"><span>Digital to physical</span><span>Est. 3D</span></div></div>
-      <div class="art-label">MADE TO MAKE</div>
+    <div class="hero-art" aria-label="Black 3D dragon sculpture crawling over dark stone">
+      <img class="dragon-image" src="./print3d-dragon.webp" alt="Black dragon sculpture crawling over rugged obsidian stone with subtle lime-green highlights" fetchpriority="high">
     </div>
   </div>
   <div class="scroll-note">Scroll to explore &nbsp; ↓</div>
